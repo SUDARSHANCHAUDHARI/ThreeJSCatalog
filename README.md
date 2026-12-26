@@ -1,6 +1,6 @@
 # Three.js Catalog
 
-Private umbrella catalog for the **35** repositories in the SudarshanTechLabs **Three.js** category.
+Catalog of the **35** repositories in the SudarshanTechLabs **Three.js** category.
 
 ## Repositories
 
