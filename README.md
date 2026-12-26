@@ -40,7 +40,7 @@ Private umbrella catalog for the **35** repositories in the SudarshanTechLabs **
 | [ThreeJSShatterPane](https://github.com/SUDARSHANCHAUDHARI/ThreeJSShatterPane) | A pane of glass shattering under your pointer, rendered live with three.js. | HTML | Public |
 | [ThreeJSSlowSmash](https://github.com/SUDARSHANCHAUDHARI/ThreeJSSlowSmash) | Slow-motion smash of a glass object, rendered live with three.js. | JavaScript | Public |
 | [ThreeJSTorusDrift](https://github.com/SUDARSHANCHAUDHARI/ThreeJSTorusDrift) | Glass tori drifting over scrolling rows of your own text, rendered live with three.js. | HTML | Public |
-| [ThreeJSWebGPUStormSea](https://github.com/SUDARSHANCHAUDHARI/ThreeJSWebGPUStormSea) | A sailing ship in a storm on a real FFT ocean, rendered with three.js WebGPU compute shaders. | HTML | Private |
+| [ThreeJSWebGPUStormSea](https://github.com/SUDARSHANCHAUDHARI/ThreeJSWebGPUStormSea) | A sailing ship in a storm on a real FFT ocean, rendered with three.js WebGPU compute shaders. | HTML | Public |
 
 ## Catalog policy
 
